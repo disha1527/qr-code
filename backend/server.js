@@ -20,6 +20,10 @@ app.get("/api/menu", (req, res) => {
 
 // SERVER START
 const PORT = 5000;
-app.listen(PORT, () => {
-  console.log("Backend running on port " + PORT);
+// app.listen(PORT, () => {
+//   console.log("Backend running on port " + PORT);
+// });
+
+app.listen(5000, "0.0.0.0", () => {
+  console.log("Server running on port 5000");
 });
